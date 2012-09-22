@@ -1,3 +1,9 @@
 # Release 2.7 (September 22, 2012) 
 1. Pull Requests Merged: [#23](https://github.com/debasishg/scala-redis/pull/23), [#25](https://github.com/debasishg/scala-redis/pull/25), [#27](https://github.com/debasishg/scala-redis/pull/27), [#28](https://github.com/debasishg/scala-redis/pull/28), [#29](https://github.com/debasishg/scala-redis/pull/29), [#34](https://github.com/debasishg/scala-redis/pull/34), [#35](https://github.com/debasishg/scala-redis/pull/35), [#36](https://github.com/debasishg/scala-redis/pull/36), [#41](https://github.com/debasishg/scala-redis/pull/41)
 2. Issues Closed: [#26](https://github.com/debasishg/scala-redis/issues/26), [#33](https://github.com/debasishg/scala-redis/issues/33), [#38](https://github.com/debasishg/scala-redis/issues/38), [#39](https://github.com/debasishg/scala-redis/issues/39), [#40](https://github.com/debasishg/scala-redis/issues/40)
+
+***
+
+_**Note: Issue #41 (via pull request #41) will cause some existing APIs / clients to break. But it had to be done to ensure proper data type usage for commands like INCR. Note an integer in redis is a signed 64-bit, this is Long in Scala. Treating it like an Int will cause problems in many cases.**_
+
+

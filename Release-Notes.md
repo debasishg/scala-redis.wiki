@@ -1,3 +1,12 @@
+### Release 2.9 (December 15, 2012) 
+
+**Features:**
+* Runs in Scala 2.10.0-RC5, 2.9.2 and 2.9.1
+* Added some features of Redis 2.6
+* Pull Requests Merged: [#52](https://github.com/debasishg/scala-redis/pull/52), [#54](https://github.com/debasishg/scala-redis/pull/54), [#59](https://github.com/debasishg/scala-redis/pull/59)
+* Issues Closed: [#52](https://github.com/debasishg/scala-redis/issues/52), [#53](https://github.com/debasishg/scala-redis/issues/53), [#54](https://github.com/debasishg/scala-redis/issues/54), [#56](https://github.com/debasishg/scala-redis/issues/56), [#57](https://github.com/debasishg/scala-redis/issues/57), [#58](https://github.com/debasishg/scala-redis/issues/58), [#59](https://github.com/debasishg/scala-redis/issues/59)
+
+
 ### Release 2.8 (November 11, 2012) 
 
 **Features:**

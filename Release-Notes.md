@@ -1,3 +1,8 @@
+### Release 3.0 (May 10, 2015) 
+
+* Issues Fixed: [#135](https://github.com/debasishg/scala-redis/issues/135), [#139](https://github.com/debasishg/scala-redis/issues/139), [#140](https://github.com/debasishg/scala-redis/issues/140)
+* API Changes: HyperLogLog APIs now return ```Option```. Sorry for the change in API, but the previous version would cause ```NullPointerException``` in pipelining.
+
 ### Release 2.9 (December 15, 2012) 
 
 **Features:**
